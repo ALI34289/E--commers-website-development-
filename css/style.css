@@ -1,0 +1,82 @@
+/* General Body Styles */
+body {
+    font-family: 'Lato', sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Merriweather', serif;
+    font-weight: 700;
+}
+
+/* Navbar Customization */
+.navbar {
+    transition: background-color 0.3s ease-in-out;
+}
+
+/* Hero Section */
+.hero-section {
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* Card Customization */
+.card {
+    border: none;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+    color: #0056b3;
+}
+
+/* Footer */
+footer.bg-dark {
+    background-color: #212529 !important;
+}
+
+/* Spacing Utilities */
+.my-5 {
+    margin-top: 3rem !important;
+    margin-bottom: 3rem !important;
+}
+
+.pt-4 {
+    padding-top: 1.5rem !important;
+}
+
+.py-5 {
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+}
+
+.mt-5 {
+    margin-top: 3rem !important;
+}
+
+/* Adding a bit more elegance to the form */
+#contactForm .form-control {
+    border-radius: 0.25rem;
+}
+
+#contactForm .form-control:focus {
+    border-color: #0056b3;
+    box-shadow: 0 0 0 0.2rem rgba(0, 86, 179, 0.25);
+}
+
+#submitButton {
+    background-color: #0056b3;
+    border-color: #0056b3;
+    transition: background-color 0.2s ease-in-out;
+}
+
+#submitButton:hover {
+    background-color: #004494;
+    border-color: #004494;
+}
